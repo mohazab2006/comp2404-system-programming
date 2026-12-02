@@ -1,0 +1,33 @@
+COMP 2404 B - Assignment 5 (integrated with Assignment 4)
+
+Name: Mohamed Azab 101331588
+
+Purpose: Simulate Timmy and Harold escaping the Snorc Pit while snorcs
+         try to bite them and Ninjas rappel down to rescue them. Ninjas
+         bitten by a snorc become giant snorcs. The pit uses the A4 layout
+         with walls and rocky ledges: heroes must go around ledges, while
+         snorcs climb over them and Ninjas rappel past them. Movement uses
+         the Strategy pattern and all participants are stored in a List
+         class template.
+
+Header files: defs.h, Escape.h, List.h, Pit.h, Position.h, Participant.h,
+              Hero.h, Snorc.h, Ninja.h, MoveBehaviour.h
+
+Source files: main.cc, Escape.cc, Pit.cc, Position.cc, Participant.cc,
+              Hero.cc, Snorc.cc, Ninja.cc, MoveBehaviour.cc, random.cc
+
+Other files: Makefile, README
+Data files: None
+
+Compilation (course VM, g++ with C++11):
+  make
+
+To run the program:
+  ./a5
+
+There are no command-line arguments.
+The pit is printed after every step of the simulation, and the outcome for
+each hero is printed once both heroes have escaped, been rescued, or died.
+
+To remove the executable and object files:
+  make clean
